@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Free online Simple Interest Rate Calculator to quickly compute interest earned and total maturity amount based on principal, annual interest rate, and time period."
+  />
+  <title>Simple Interest Rate Calculator | Fast Financial Interest Tool</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="maindiv">
+    <h1>Simple Interest Rate Calculator</h1>
+
+    <div class="input-group">
+      <label for="principal">Principal Amount ($):</label>
+      <input type="number" id="principal" placeholder="Enter principal amount" />
+    </div>
+
+    <div class="input-group">
+      <label for="rate">Annual Interest Rate (%):</label>
+      <input type="number" id="rate" step="0.01" placeholder="Enter interest rate" />
+    </div>
+
+    <div class="input-group">
+      <label for="years">No. of Years:</label>
+      <input type="number" id="years" placeholder="Enter number of years" />
+    </div>
+
+    <button id="calculate-btn" onclick="compute()">Compute Interest</button>
+
+    <div id="result" class="result-box"></div>
+
+    <footer>
+      &#169; Simple Interest Rate Calculator
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
